@@ -159,7 +159,7 @@ bootstrap();
 
 **src/application.module.ts**
 
-```
+```typescript
 import { Module } from '@nestjs/common';
 import { RenderModule } from 'nest-next';
 import { AppController } from './app.controller';
@@ -173,7 +173,7 @@ export class AppModule {}
 
 **src/app.controller.ts**
 
-```
+```typescript
 import { Controller, Get, Query, Render } from '@nestjs/common';
 
 @Controller()
@@ -188,7 +188,7 @@ export class AppController {
 
 **pages/views/Index.tsx**
 
-```
+```typescript
 import * as React from 'react';
 import { NextPage, NextPageContext } from 'next';
 
